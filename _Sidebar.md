@@ -1,4 +1,4 @@
-[首页 Home](https://github.com/LuoXiao-Wing/Tea-the-Story/wiki/%E9%A6%96%E9%A1%B5-Home)
+[首页 Home](https://github.com/LuoXiao-Wing/Tea-the-Story/wiki/Home)
 
 1. CraftTweaker 支持 CraftTweaker Support
 
