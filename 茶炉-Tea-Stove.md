@@ -1,4 +1,4 @@
-#### 蒸青模式 Steam Mode
+## 蒸青模式 Steam Mode
 
 ###### 添加配方 Add Recipe
 
@@ -18,7 +18,7 @@ mods.teastory.TeaStove.Steam.remove(inputs, output);
 mods.teastory.TeaStove.Steam.removeAll();
 ```
 
-#### 烘青模式 Bake Mode
+## 烘青模式 Bake Mode
 
 ###### 添加配方 Add Recipe
 
