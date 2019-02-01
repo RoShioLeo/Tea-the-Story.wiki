@@ -1,6 +1,4 @@
-## 茶簸箕 Tea Pan
-
-#### 干燥模式 Drying Mode
+## 干燥模式 Drying Mode
 
 ###### 添加配方 Add Recipe
 
@@ -20,7 +18,7 @@ mods.teastory.Teapan.InSun.remove(inputs, output);
 mods.teastory.Teapan.InSun.removeAll();
 ```
 
-#### 发酵模式 Fermentation Mode
+## 发酵模式 Fermentation Mode
 
 ###### 添加配方 Add Recipe
 
