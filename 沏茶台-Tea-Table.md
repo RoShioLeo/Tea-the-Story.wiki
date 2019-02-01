@@ -1,5 +1,3 @@
-## 沏茶台 Tea Table
-
 ###### 添加一般配方（四格） Add Normal Recipe (4 slots)
 
 ```ZenScript
