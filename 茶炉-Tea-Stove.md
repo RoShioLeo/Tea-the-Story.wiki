@@ -1,5 +1,3 @@
-## 茶炉 Tea Stove
-
 #### 蒸青模式 Steam Mode
 
 ###### 添加配方 Add Recipe
