@@ -7,7 +7,7 @@ mods.teastory.TeaTable.addNormalRecipe(leaves, tools, cup, sugars, output);
 ###### 添加无糖配方（三格） Add No Sugar Recipe (3 slots)
 
 ```ZenScript
-mods.teastory.TeaTable.addNoSuagrRecipe(leaves, tools, cup, output);
+mods.teastory.TeaTable.addNoSugarRecipe(leaves, tools, cup, output);
 ```
 
 ###### 添加无工具配方（三格） Add No Tool Recipe (3 slots)
@@ -31,7 +31,7 @@ mods.teastory.TeaTable.removeNormalRecipe(leaves, tools, cup, sugars, output);
 ###### 移除无糖配方（三格） Remove No Sugar Recipe (3 slots)
 
 ```ZenScript
-mods.teastory.TeaTable.removeNoSuagrRecipe(leaves, tools, cup, output);
+mods.teastory.TeaTable.removeNoSugarRecipe(leaves, tools, cup, output);
 ```
 
 ###### 移除无工具配方（三格） Remove No Tool Recipe (3 slots)
